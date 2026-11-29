@@ -8,7 +8,7 @@ CS4207 group project. A classifier that predicts whether a yellow-taxi trip is p
 | -------------------------------- | -------------------------------------------------------------------------- |
 | `notebooks/taxipay_pipeline.ipynb` | The project. Sections 0–5, covering setup, cleaning, feature extraction, model training, evaluation and reproducibility. |
 | `results/taxipay_pipeline_executed.ipynb`, `results/taxipay_pipeline.html` | **The final run, with outputs.** Rockhill, all 33 months at a 30% sample. Start here to see the results. |
-| `results/poster_5pct_run.ipynb` | Earlier run on a 5% sample of January to September 2026. The poster's figures come from this run. |
+| `results/taxipay_pipeline_executed 5%.ipynb` | Earlier run on a 5% sample of January to September 2026. The poster's figures come from this run. |
 | `requirements.txt`               | The libraries the notebook needs                                           |
 | `scripts/`                       | Two scripts for running the notebook on Rockhill                           |
 | `data/`, `prepared/`, `results/` | Created when the notebook runs (`data/` and `prepared/` are not committed) |
