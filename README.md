@@ -6,17 +6,18 @@ CS4207 group project. A classifier that predicts whether a yellow-taxi trip is p
 
 | Path                             | What it is                                                                 |
 | -------------------------------- | -------------------------------------------------------------------------- |
-| `notebooks/taxipay_pipeline.ipynb` |                   The project. Sections 0–5, covering setup, cleaning,
-feature extraction, model training, evaluation and reproducibility.           |
+| `notebooks/taxipay_pipeline.ipynb` | The project. Sections 0–5, covering setup, cleaning, feature extraction, model training, evaluation and reproducibility. |
+| `results/taxipay_pipeline_executed.ipynb`, `results/taxipay_pipeline.html` | **The final run, with outputs.** Rockhill, all 33 months at a 30% sample. Start here to see the results. |
+| `results/taxipay_pipeline_executed 5%.ipynb` | Earlier run on a 5% sample of January to September 2026. The poster's figures come from this run. |
 | `requirements.txt`               | The libraries the notebook needs                                           |
 | `scripts/`                       | Two scripts for running the notebook on Rockhill                           |
 | `data/`, `prepared/`, `results/` | Created when the notebook runs (`data/` and `prepared/` are not committed) |
 
 ## Decisions
 
-- **Data**: yellow taxi, 2026. Rockhill has January to September in `/home/cs4207/data`. Other months are downloaded from the TLC site.
-- **Split by time**: train Jan to Jun, validate Jul, test Aug and Sep.
-- **Sampling**: Rockhill keeps 5% of each month. The laptop check keeps 2%, training on January, validating on February and testing on March.
+- **Data**: yellow taxi, January 2024 to September 2026 (33 months), in `/home/cs4207/data` on Rockhill. Other months are downloaded from the TLC site.
+- **Split by time**: train January 2024 to June 2026, validate July 2026, test August and September 2026.
+- **Sampling**: Rockhill keeps a fixed 30% of each month (25.8M training trips). A 100% run ran out of memory on Rockhill. The laptop check keeps 2%, training on January 2026, validating on February and testing on March.
 - **Label**: `is_cash` = 1 for cash, 0 for card. Other payment codes are dropped. Cash is the minority class, so we report precision, recall, F1 and PR-AUC for cash, not just accuracy.
 - **Leakage**: `tip_amount` and `total_amount` are never used. The data records card tips automatically, while tips for cash aren't. This would end up telling our model the answer.
 
@@ -40,7 +41,7 @@ On Rockhill, run `bash scripts/run_notebook.sh` from the repository root to save
 
 The notebook uses Python 3.12 and the dependencies listed in `requirements.txt`.
 
-On a local machine, the notebook uses January to March 2026, sampling 2% of trips from each month. On Rockhill, it uses January to September 2026 with a 5% sample.
+On a local machine, the notebook uses January to March 2026, sampling 2% of trips from each month. On Rockhill, it uses all 33 months, January 2024 to September 2026, with a 30% sample.
 
 All configuration settings, including the random seed and maximum worker count, are defined in Section 0. The notebook records the Python environment, hardware details and experiment configuration in `results/00_run_info.json`.
 
