@@ -1,233 +1,45 @@
 {
   "sampling": {
-    "month": "2026-01",
-    "sampled_per_run": 74498,
-    "unseeded_different_trip_ids": 146054,
+    "month": "2024-01",
+    "sampled_per_run": 889387,
+    "unseeded_different_trip_ids": 1245860,
     "unseeded_varied": true,
     "seeded_outputs_match": true,
     "runs": [
       {
         "setting": "unseeded",
         "run": 1,
-        "row_id_hash": "d95abdd3ee9d24fef20d00264cf52b0aa59bd09089ecd0e72155808afe55cd5b"
+        "row_id_hash": "8dd61ab59a75d59900f20a46024b6d833c7aef7289cc1c32fd8b714a7f62ff18"
       },
       {
         "setting": "unseeded",
         "run": 2,
-        "row_id_hash": "1fd2b3b892739444c82bccd81fef136b096d0a2232fd3129c4936ef25b68de25"
+        "row_id_hash": "b57ff35f882a13254bb07071858aa36c0e2e08ff8c9efce2145f7875356224ca"
       },
       {
         "setting": "seeded",
         "run": 1,
-        "row_id_hash": "a6dd424b31b96bfa838aa3e8c7275301dbc6ad6cd91ee023a2fcd89aa16d18dc"
+        "row_id_hash": "e85d9844a856222ba51de3910eb0858a69591d841e3f684bc7f69ef2e0288969"
       },
       {
         "setting": "seeded",
         "run": 2,
-        "row_id_hash": "a6dd424b31b96bfa838aa3e8c7275301dbc6ad6cd91ee023a2fcd89aa16d18dc"
+        "row_id_hash": "e85d9844a856222ba51de3910eb0858a69591d841e3f684bc7f69ef2e0288969"
       }
     ]
   },
   "feature_ordering": {
-    "completion_order_varied": true,
+    "completion_order_varied": false,
     "fixed_outputs_match": true,
     "runs": [
       {
         "run": 1,
         "task_order": [
-          "trip_flags",
-          "time_and_speed",
-          "recorded_features"
-        ],
-        "column_order": [
-          "has_tolls",
-          "is_airport",
-          "same_zone",
-          "hour",
-          "day_of_week",
-          "is_weekend",
-          "is_night",
-          "duration_min",
-          "speed_mph",
-          "fare_per_mile",
-          "trip_distance",
-          "fare_amount",
-          "extra",
-          "tolls_amount",
-          "congestion_surcharge",
-          "airport_fee",
-          "cbd_congestion_fee",
-          "passenger_count",
-          "store_and_fwd",
-          "VendorID",
-          "RatecodeID",
-          "PULocationID",
-          "DOLocationID",
-          "route",
-          "is_cash"
-        ],
-        "completion_table_matches_sequential": false,
-        "fixed_table_matches_sequential": true
-      },
-      {
-        "run": 2,
-        "task_order": [
-          "trip_flags",
-          "time_and_speed",
-          "recorded_features"
-        ],
-        "column_order": [
-          "has_tolls",
-          "is_airport",
-          "same_zone",
-          "hour",
-          "day_of_week",
-          "is_weekend",
-          "is_night",
-          "duration_min",
-          "speed_mph",
-          "fare_per_mile",
-          "trip_distance",
-          "fare_amount",
-          "extra",
-          "tolls_amount",
-          "congestion_surcharge",
-          "airport_fee",
-          "cbd_congestion_fee",
-          "passenger_count",
-          "store_and_fwd",
-          "VendorID",
-          "RatecodeID",
-          "PULocationID",
-          "DOLocationID",
-          "route",
-          "is_cash"
-        ],
-        "completion_table_matches_sequential": false,
-        "fixed_table_matches_sequential": true
-      },
-      {
-        "run": 3,
-        "task_order": [
-          "trip_flags",
-          "time_and_speed",
-          "recorded_features"
-        ],
-        "column_order": [
-          "has_tolls",
-          "is_airport",
-          "same_zone",
-          "hour",
-          "day_of_week",
-          "is_weekend",
-          "is_night",
-          "duration_min",
-          "speed_mph",
-          "fare_per_mile",
-          "trip_distance",
-          "fare_amount",
-          "extra",
-          "tolls_amount",
-          "congestion_surcharge",
-          "airport_fee",
-          "cbd_congestion_fee",
-          "passenger_count",
-          "store_and_fwd",
-          "VendorID",
-          "RatecodeID",
-          "PULocationID",
-          "DOLocationID",
-          "route",
-          "is_cash"
-        ],
-        "completion_table_matches_sequential": false,
-        "fixed_table_matches_sequential": true
-      },
-      {
-        "run": 4,
-        "task_order": [
-          "trip_flags",
-          "time_and_speed",
-          "recorded_features"
-        ],
-        "column_order": [
-          "has_tolls",
-          "is_airport",
-          "same_zone",
-          "hour",
-          "day_of_week",
-          "is_weekend",
-          "is_night",
-          "duration_min",
-          "speed_mph",
-          "fare_per_mile",
-          "trip_distance",
-          "fare_amount",
-          "extra",
-          "tolls_amount",
-          "congestion_surcharge",
-          "airport_fee",
-          "cbd_congestion_fee",
-          "passenger_count",
-          "store_and_fwd",
-          "VendorID",
-          "RatecodeID",
-          "PULocationID",
-          "DOLocationID",
-          "route",
-          "is_cash"
-        ],
-        "completion_table_matches_sequential": false,
-        "fixed_table_matches_sequential": true
-      },
-      {
-        "run": 5,
-        "task_order": [
-          "trip_flags",
-          "time_and_speed",
-          "recorded_features"
-        ],
-        "column_order": [
-          "has_tolls",
-          "is_airport",
-          "same_zone",
-          "hour",
-          "day_of_week",
-          "is_weekend",
-          "is_night",
-          "duration_min",
-          "speed_mph",
-          "fare_per_mile",
-          "trip_distance",
-          "fare_amount",
-          "extra",
-          "tolls_amount",
-          "congestion_surcharge",
-          "airport_fee",
-          "cbd_congestion_fee",
-          "passenger_count",
-          "store_and_fwd",
-          "VendorID",
-          "RatecodeID",
-          "PULocationID",
-          "DOLocationID",
-          "route",
-          "is_cash"
-        ],
-        "completion_table_matches_sequential": false,
-        "fixed_table_matches_sequential": true
-      },
-      {
-        "run": 6,
-        "task_order": [
-          "trip_flags",
           "recorded_features",
+          "trip_flags",
           "time_and_speed"
         ],
         "column_order": [
-          "has_tolls",
-          "is_airport",
-          "same_zone",
           "trip_distance",
           "fare_amount",
           "extra",
@@ -243,6 +55,194 @@
           "DOLocationID",
           "route",
           "is_cash",
+          "has_tolls",
+          "is_airport",
+          "same_zone",
+          "hour",
+          "day_of_week",
+          "is_weekend",
+          "is_night",
+          "duration_min",
+          "speed_mph",
+          "fare_per_mile"
+        ],
+        "completion_table_matches_sequential": false,
+        "fixed_table_matches_sequential": true
+      },
+      {
+        "run": 2,
+        "task_order": [
+          "recorded_features",
+          "trip_flags",
+          "time_and_speed"
+        ],
+        "column_order": [
+          "trip_distance",
+          "fare_amount",
+          "extra",
+          "tolls_amount",
+          "congestion_surcharge",
+          "airport_fee",
+          "cbd_congestion_fee",
+          "passenger_count",
+          "store_and_fwd",
+          "VendorID",
+          "RatecodeID",
+          "PULocationID",
+          "DOLocationID",
+          "route",
+          "is_cash",
+          "has_tolls",
+          "is_airport",
+          "same_zone",
+          "hour",
+          "day_of_week",
+          "is_weekend",
+          "is_night",
+          "duration_min",
+          "speed_mph",
+          "fare_per_mile"
+        ],
+        "completion_table_matches_sequential": false,
+        "fixed_table_matches_sequential": true
+      },
+      {
+        "run": 3,
+        "task_order": [
+          "recorded_features",
+          "trip_flags",
+          "time_and_speed"
+        ],
+        "column_order": [
+          "trip_distance",
+          "fare_amount",
+          "extra",
+          "tolls_amount",
+          "congestion_surcharge",
+          "airport_fee",
+          "cbd_congestion_fee",
+          "passenger_count",
+          "store_and_fwd",
+          "VendorID",
+          "RatecodeID",
+          "PULocationID",
+          "DOLocationID",
+          "route",
+          "is_cash",
+          "has_tolls",
+          "is_airport",
+          "same_zone",
+          "hour",
+          "day_of_week",
+          "is_weekend",
+          "is_night",
+          "duration_min",
+          "speed_mph",
+          "fare_per_mile"
+        ],
+        "completion_table_matches_sequential": false,
+        "fixed_table_matches_sequential": true
+      },
+      {
+        "run": 4,
+        "task_order": [
+          "recorded_features",
+          "trip_flags",
+          "time_and_speed"
+        ],
+        "column_order": [
+          "trip_distance",
+          "fare_amount",
+          "extra",
+          "tolls_amount",
+          "congestion_surcharge",
+          "airport_fee",
+          "cbd_congestion_fee",
+          "passenger_count",
+          "store_and_fwd",
+          "VendorID",
+          "RatecodeID",
+          "PULocationID",
+          "DOLocationID",
+          "route",
+          "is_cash",
+          "has_tolls",
+          "is_airport",
+          "same_zone",
+          "hour",
+          "day_of_week",
+          "is_weekend",
+          "is_night",
+          "duration_min",
+          "speed_mph",
+          "fare_per_mile"
+        ],
+        "completion_table_matches_sequential": false,
+        "fixed_table_matches_sequential": true
+      },
+      {
+        "run": 5,
+        "task_order": [
+          "recorded_features",
+          "trip_flags",
+          "time_and_speed"
+        ],
+        "column_order": [
+          "trip_distance",
+          "fare_amount",
+          "extra",
+          "tolls_amount",
+          "congestion_surcharge",
+          "airport_fee",
+          "cbd_congestion_fee",
+          "passenger_count",
+          "store_and_fwd",
+          "VendorID",
+          "RatecodeID",
+          "PULocationID",
+          "DOLocationID",
+          "route",
+          "is_cash",
+          "has_tolls",
+          "is_airport",
+          "same_zone",
+          "hour",
+          "day_of_week",
+          "is_weekend",
+          "is_night",
+          "duration_min",
+          "speed_mph",
+          "fare_per_mile"
+        ],
+        "completion_table_matches_sequential": false,
+        "fixed_table_matches_sequential": true
+      },
+      {
+        "run": 6,
+        "task_order": [
+          "recorded_features",
+          "trip_flags",
+          "time_and_speed"
+        ],
+        "column_order": [
+          "trip_distance",
+          "fare_amount",
+          "extra",
+          "tolls_amount",
+          "congestion_surcharge",
+          "airport_fee",
+          "cbd_congestion_fee",
+          "passenger_count",
+          "store_and_fwd",
+          "VendorID",
+          "RatecodeID",
+          "PULocationID",
+          "DOLocationID",
+          "route",
+          "is_cash",
+          "has_tolls",
+          "is_airport",
+          "same_zone",
           "hour",
           "day_of_week",
           "is_weekend",
@@ -256,5 +256,5 @@
       }
     ]
   },
-  "both_sources_demonstrated": true
+  "both_sources_demonstrated": false
 }

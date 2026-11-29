@@ -1,9 +1,9 @@
 {
-  "months": 3,
+  "months": 33,
   "workers": 3,
-  "sample_fraction": 0.02,
-  "sequential_s": 46.19,
-  "parallel_s": 1.64,
-  "speedup": 28.16,
+  "sample_fraction": 0.3,
+  "sequential_s": 55.23,
+  "parallel_s": 19.78,
+  "speedup": 2.79,
   "outputs_match": true
 }

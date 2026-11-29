@@ -1,10 +1,10 @@
 {
-  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
-  "platform": "Windows-11-10.0.26200-SP0",
-  "machine": "AMD64",
-  "logical_cpus": 12,
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "logical_cpus": 64,
   "slurm_cpus_per_task": null,
-  "slurm_cpus_on_node": null,
+  "slurm_cpus_on_node": "2",
   "packages": {
     "numpy": "2.5.5",
     "pandas": "3.1.1",
@@ -15,22 +15,53 @@
     "ipykernel": "7.4.0",
     "nbconvert": "7.17.2"
   },
-  "on_rockhill": false,
+  "on_rockhill": true,
   "train_months": [
-    "2026-01"
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06"
   ],
   "validation_months": [
-    "2026-02"
+    "2026-07"
   ],
   "test_months": [
-    "2026-03"
+    "2026-08",
+    "2026-09"
   ],
-  "sample_fraction": 0.02,
+  "sample_fraction": 0.3,
   "seed": 4207,
   "max_workers": 3,
   "thread_limits": {
     "OMP_NUM_THREADS": "1",
     "OPENBLAS_NUM_THREADS": "1",
     "MKL_NUM_THREADS": "1"
-  }
+  },
+  "notebook_runtime_seconds": 11766.96
 }

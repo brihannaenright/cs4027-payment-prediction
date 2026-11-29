@@ -1,4 +1,34 @@
 split,month,source,MB,trips
-train,2026-01,downloaded now,64.2,3724889
-val,2026-02,downloaded now,58.7,3399866
-test,2026-03,downloaded now,67.9,3952451
+train,2024-01,Rockhill shared folder,50.0,2964624
+train,2024-02,Rockhill shared folder,50.3,3007526
+train,2024-03,Rockhill shared folder,60.1,3582628
+train,2024-04,Rockhill shared folder,59.1,3514289
+train,2024-05,Rockhill shared folder,62.6,3723833
+train,2024-06,Rockhill shared folder,59.9,3539193
+train,2024-07,Rockhill shared folder,52.3,3076903
+train,2024-08,Rockhill shared folder,51.1,2979183
+train,2024-09,Rockhill shared folder,61.2,3633030
+train,2024-10,Rockhill shared folder,64.3,3833771
+train,2024-11,Rockhill shared folder,60.7,3646369
+train,2024-12,Rockhill shared folder,61.5,3668371
+train,2025-01,Rockhill shared folder,59.2,3475226
+train,2025-02,Rockhill shared folder,60.3,3577543
+train,2025-03,Rockhill shared folder,70.0,4145257
+train,2025-04,Rockhill shared folder,67.4,3970553
+train,2025-05,Rockhill shared folder,77.8,4591845
+train,2025-06,Rockhill shared folder,73.5,4322960
+train,2025-07,Rockhill shared folder,66.9,3898963
+train,2025-08,Rockhill shared folder,62.3,3574091
+train,2025-09,Rockhill shared folder,72.4,4251015
+train,2025-10,Rockhill shared folder,75.3,4428699
+train,2025-11,Rockhill shared folder,71.1,4181444
+train,2025-12,Rockhill shared folder,73.7,4305006
+train,2026-01,Rockhill shared folder,64.2,3724889
+train,2026-02,Rockhill shared folder,58.7,3399866
+train,2026-03,Rockhill shared folder,67.9,3952451
+train,2026-04,Rockhill shared folder,64.8,3831240
+train,2026-05,Rockhill shared folder,69.7,4090836
+train,2026-06,Rockhill shared folder,65.5,3837248
+val,2026-07,Rockhill shared folder,61.7,3530109
+test,2026-08,Rockhill shared folder,59.0,3336716
+test,2026-09,Rockhill shared folder,67.4,3876044
