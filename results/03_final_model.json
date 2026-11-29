@@ -1,0 +1,82 @@
+{
+  "model": "gradient boosting",
+  "params": {
+    "learning_rate": 0.1,
+    "max_leaf_nodes": 63,
+    "class_weight": "balanced"
+  },
+  "threshold": 0.5599,
+  "features": [
+    "hour",
+    "duration_min",
+    "speed_mph",
+    "fare_per_mile",
+    "trip_distance",
+    "fare_amount",
+    "extra",
+    "tolls_amount",
+    "congestion_surcharge",
+    "airport_fee",
+    "cbd_congestion_fee",
+    "passenger_count",
+    "is_weekend",
+    "is_night",
+    "has_tolls",
+    "is_airport",
+    "same_zone",
+    "store_and_fwd",
+    "VendorID",
+    "RatecodeID",
+    "day_of_week",
+    "PULocationID",
+    "DOLocationID",
+    "route"
+  ],
+  "trained_on": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06"
+  ],
+  "threshold_chosen_on": [
+    "2026-07"
+  ],
+  "val_at_0.5": {
+    "precision": 0.2173,
+    "recall": 0.5706,
+    "f1": 0.3148,
+    "pr_auc": 0.3217
+  },
+  "val_at_threshold": {
+    "precision": 0.2695,
+    "recall": 0.41,
+    "f1": 0.3252,
+    "pr_auc": 0.3217
+  }
+}
