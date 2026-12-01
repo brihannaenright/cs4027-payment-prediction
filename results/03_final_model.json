@@ -3,9 +3,9 @@
   "params": {
     "learning_rate": 0.1,
     "max_leaf_nodes": 63,
-    "class_weight": "balanced"
+    "class_weight": null
   },
-  "threshold": 0.5599,
+  "threshold": 0.1619,
   "features": [
     "hour",
     "duration_min",
@@ -68,15 +68,15 @@
     "2026-07"
   ],
   "val_at_0.5": {
-    "precision": 0.2173,
-    "recall": 0.5706,
-    "f1": 0.3148,
-    "pr_auc": 0.3217
+    "precision": 0.6913,
+    "recall": 0.0865,
+    "f1": 0.1537,
+    "pr_auc": 0.3193
   },
   "val_at_threshold": {
-    "precision": 0.2695,
-    "recall": 0.41,
-    "f1": 0.3252,
-    "pr_auc": 0.3217
+    "precision": 0.2696,
+    "recall": 0.4134,
+    "f1": 0.3263,
+    "pr_auc": 0.3193
   }
 }
