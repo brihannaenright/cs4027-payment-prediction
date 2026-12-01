@@ -7834,7 +7834,7 @@ a.anchor-link {
 <tr>
 <td>4 · Evaluation</td>
 <td>Score the final model on the test months, once</td>
-<td>Ilja (5% run, January to September 2026), Francis (30% run, all 33 months)</td>
+<td>Ilja (5% run, January to September 2026), Francis (100% run, all 33 months)</td>
 </tr>
 <tr>
 <td>5 · Reproducibility</td>
@@ -7844,8 +7844,8 @@ a.anchor-link {
 </tbody>
 </table>
 <p><strong>How to run it.</strong> Run each section in order.</p>
-<p><strong>About this run.</strong> Rockhill, 64 logical CPUs (2 allocated by Slurm), 3 h 16 min. All 33 months (January 2024 to September 2026) with a fixed 30% sample of each month's trips. At 30% (25.8M training trips), the model search used about 72 GB: about 21 GB per worker and 9.5 GB for the main process, since each worker holds its own copy of the training data. A 100% run (86M trips) ran out of memory on Rockhill once the parallel search started. The poster uses an earlier 5% sample of January to September 2026.</p>
-<p><strong>Laptop vs Rockhill.</strong> On a laptop, Section 0 samples 2% of January to March 2026. On Rockhill it uses all 33 months, January 2024 to September 2026, and keeps a fixed 30% sample of each month's trips (about 25.8 million training trips). Data, prepared tables and results are saved under the repository root. Section 0 records the environment and configuration in <code>results/00_run_info.json</code>.</p>
+<p><strong>About this run.</strong> Rockhill, 64 logical CPUs (2 allocated by Slurm), 3 h 35 min. All 33 months (January 2024 to September 2026) and 100% of trips (86M training trips) for cleaning, features, the final model and testing. The model search compares the 11 candidates on a fixed 10% sample of train (8.6M trips): an earlier run with every candidate on all 86M trips ran out of memory on Rockhill, since each of the 3 workers holds its own copy of the training data. With the 10% sample the search used about 62 GB (about 11 GB per worker, 29 GB for the main process). The best candidate is then refit on all 86M training trips. The poster uses an earlier 5% sample of January to September 2026.</p>
+<p><strong>Laptop vs Rockhill.</strong> On a laptop, Section 0 samples 2% of January to March 2026. On Rockhill it uses all 33 months, January 2024 to September 2026, and keeps every trip (about 86 million training trips). Data, prepared tables and results are saved under the repository root. Section 0 records the environment and configuration in <code>results/00_run_info.json</code>.</p>
 </div>
 </div>
 </div>
@@ -8970,7 +8970,7 @@ Dispute         3935           0.010           0.020
 <p>The sequential and parallel runs save to separate temporary folders. After timing both runs, we check that each month's tables match exactly, then combine the months in chronological order and check again. The verified parallel files are saved in <code>prepared/</code> for later sections.</p>
 <p>The table shows how many trips were in each file, how many were sampled and how many passed cleaning. It also counts the sampled trips dropped for Flex Fare, missing payment values and other payment codes, and how many fail each cleaning rule.</p>
 <p>Each month's processing time is shown too. Larger or slower months can leave some workers waiting for others to finish.</p>
-<p>Slurm reports 2 CPUs, but the node has 64 and doesn't restrict the job to its allocation, so 3 workers can run on separate cores. This is likely why cleaning reaches 2.79 times with 3 workers.</p>
+<p>Slurm reports 2 CPUs, but the node has 64 and doesn't restrict the job to its allocation, so 3 workers can run on separate cores. This is likely why cleaning reaches 2.64 times with 3 workers.</p>
 </div>
 </div>
 </div>
@@ -11871,7 +11871,7 @@ Fastest candidate: 146.95 seconds
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>In this run the model search runs in parallel only (<code>RUN_SEQUENTIAL_SEARCH = False</code>), because training all 11 candidates one at a time as well would roughly triple the model search time at this data size. Sequential and parallel execution are compared, with outputs checked to match, in Section 1 (data cleaning) and Section 2 (feature extraction). Setting <code>RUN_SEQUENTIAL_SEARCH = True</code> runs the search both ways and checks that the validation scores match. We also compare how long individual candidates take, since slower models can leave other workers idle.</p>
-<p>Candidates take 197 s to 2,656 s. The slowest ones (random forest, gradient boosting with 63 leaves) set the total time, leaving other workers idle near the end.</p>
+<p>On the 10% search sample, candidates take 147 s to 945 s. The slowest ones (random forest, gradient boosting with 63 leaves) set the total time, leaving other workers idle near the end.</p>
 </div>
 </div>
 </div>
@@ -11882,7 +11882,7 @@ Fastest candidate: 146.95 seconds
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="3.4-Comparing-the-models-on-val">3.4 Comparing the models on val<a class="anchor-link" href="#3.4-Comparing-the-models-on-val">¶</a></h3><p>The best candidate of each kind, as precision-recall curves on val. A curve further up and to the right is better. The dashed line is the cash share, which is what guessing would give.</p>
+<h3 id="3.4-Comparing-the-models-on-val">3.4 Comparing the models on val<a class="anchor-link" href="#3.4-Comparing-the-models-on-val">¶</a></h3><p>The best candidate of each kind, as precision-recall curves on val. The final model (the overall best) is refit on all of train; the other two are refit on the same 10% sample as the search and are shown for comparison only. A curve further up and to the right is better. The dashed line is the cash share, which is what guessing would give.</p>
 </div>
 </div>
 </div>
@@ -12373,7 +12373,7 @@ at 0.162     0.2696  0.4134  0.3263  0.3193
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="5.1-Sampling-the-same-trips">5.1 Sampling the same trips<a class="anchor-link" href="#5.1-Sampling-the-same-trips">¶</a></h3><p>Sampling can pick different trips each time it runs. We use the original row indices from the first training month's file so we can tell exactly which trips were selected.</p>
-<p>We sample twice without a seed, then twice with the same per-month seed used in Section 1. Each sample is a separate worker job. The table shows whether the selected trips match. The row IDs are sorted before comparison so we compare which trips were picked.</p>
+<p>We sample twice without a seed, then twice with the same per-month seed used in Section 1. Each sample is a separate worker job. The table shows whether the selected trips match. The row IDs are sorted before comparison so we compare which trips were picked. This run keeps every trip in Section 1, so the check samples at the model search fraction (<code>SEARCH_FRACTION</code>, 10%).</p>
 </div>
 </div>
 </div>
