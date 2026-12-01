@@ -1,30 +1,30 @@
 {
   "sampling": {
     "month": "2024-01",
-    "sampled_per_run": 889387,
-    "unseeded_different_trip_ids": 1245860,
+    "sampled_per_run": 296462,
+    "unseeded_different_trip_ids": 533516,
     "unseeded_varied": true,
     "seeded_outputs_match": true,
     "runs": [
       {
         "setting": "unseeded",
         "run": 1,
-        "row_id_hash": "8dd61ab59a75d59900f20a46024b6d833c7aef7289cc1c32fd8b714a7f62ff18"
+        "row_id_hash": "f79b8789f594d84e11d44ec2618a16056def1f6effec39149544372319258e39"
       },
       {
         "setting": "unseeded",
         "run": 2,
-        "row_id_hash": "b57ff35f882a13254bb07071858aa36c0e2e08ff8c9efce2145f7875356224ca"
+        "row_id_hash": "053a88b6509b3e70a9dcaa751e4e76e9448a950bc7c0541c9a27ee9a51630dc1"
       },
       {
         "setting": "seeded",
         "run": 1,
-        "row_id_hash": "e85d9844a856222ba51de3910eb0858a69591d841e3f684bc7f69ef2e0288969"
+        "row_id_hash": "647ec89da6cfe09b1ccc4c31eff20b9f8bf9a74cd7fc551a3d4d1a6d1c07e27f"
       },
       {
         "setting": "seeded",
         "run": 2,
-        "row_id_hash": "e85d9844a856222ba51de3910eb0858a69591d841e3f684bc7f69ef2e0288969"
+        "row_id_hash": "647ec89da6cfe09b1ccc4c31eff20b9f8bf9a74cd7fc551a3d4d1a6d1c07e27f"
       }
     ]
   },
